@@ -14,12 +14,15 @@ public class ScannerSolve {
         IO.print("국어 점수를 입력해주세요 : ");
         double koreanScore = scanner.nextInt();
 
-        IO.print("수학 점수를 입력해주세요 : ");
-        double mathScore = scanner.nextInt();
+        IO.print("영어 점수를 입력해주세요 : ");
+        double englishScore = scanner.nextInt();
 
         IO.println("----- 입력 결과 -----");
         IO.println("이름 : " + name);
-        IO.println("평균 점수 : " + (double) ((koreanScore+mathScore) / 2));
+        System.out.println("총점 : " + (koreanScore+englishScore));
+        IO.println("평균 점수 : " + (double) ((koreanScore+englishScore) / 2));
+
+        scanner.close();
 
         // [문제 1] 사용자에게 이름(문자열), 국어 점수(정수), 영어 점수(정수)를 입력받아
         // 이름, 총점, 평균(소수 첫째 자리)을 출력하세요.
