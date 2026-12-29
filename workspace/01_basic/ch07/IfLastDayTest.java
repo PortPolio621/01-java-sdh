@@ -1,0 +1,46 @@
+package ch07;
+
+public class IfLastDayTest {
+
+    // 입력받은 월의 마지막 날짜를 출력하세요 (윤달 계산 x)
+    static void main() {
+        int month = 4;
+
+        if (month == 2){
+            System.out.println(month + "월의 마지막 날은 28일입니다.");
+        } else if (month == 4 || month == 9 || month == 11){
+            System.out.println(month + "월의 마지막 날은 30일입니다.");
+        }
+        else {
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        }
+
+        if (month == 1){
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        } else if (month == 2) {
+            System.out.println(month + "월의 마지막 날은 28일입니다.");
+        } else if (month == 3) {
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        }else if (month == 4) {
+            System.out.println(month + "월의 마지막 날은 30일입니다.");
+        }else if (month == 5) {
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        }else if (month == 6) {
+            System.out.println(month + "월의 마지막 날은 30일입니다.");
+        }else if (month == 7) {
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        }
+        else if (month == 8) {
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        }else if (month == 9) {
+            System.out.println(month + "월의 마지막 날은 30일입니다.");
+        }else if (month == 10) {
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        }else if (month == 11) {
+            System.out.println(month + "월의 마지막 날은 30일입니다.");
+        }else if (month == 12) {
+            System.out.println(month + "월의 마지막 날은 31일입니다.");
+        }
+
+    }
+}
