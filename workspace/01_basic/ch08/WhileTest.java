@@ -16,4 +16,10 @@ public class WhileTest {
         }
         System.out.println("1부터 " + number + "까지의 합계 : " + result);
     }
+
+    public static class ForGugudanTest {
+        static void main() {
+
+        }
+    }
 }
